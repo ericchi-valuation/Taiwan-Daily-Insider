@@ -24,10 +24,10 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Sat, 28 Nov 2026 03:44:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:49:17 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Sat, 28 Nov 2026 11:44:18 +0800</pubDate>
+    <pubDate>Sun, 29 Nov 2026 10:49:13 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1795,6 +1795,14 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
       <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-11-28/TaiwanDaily_Podcast_Final.mp3" length="22816852" type="audio/mpeg"/>
       <itunes:duration>15:50</itunes:duration>
       <pubDate>Sat, 28 Nov 2026 11:44:18 +0800</pubDate>
+    </item>
+    <item>
+      <title>Taiwan Daily Insider - 2026-11-29</title>
+      <description><![CDATA[Today's episode covers the Taiex soaring past 39,000 points backed by massive state ETF purchases, Taiwan's 2026 GDP growth forecast being upgraded to 3.9% on powerful tech exports, and local election results sparking domestic political shifts and Beijing's geopolitical commentary. We also explore TSMC's NT$41.9 billion Q3 bonus pool, popular internet chatter from PTT and Dcard, and feature two exciting Taipei pop-up events: the Pokémon 30th Anniversary Pop-Up Store at LaLaport Nangang and the upcoming Chainsaw Man - Reze Arc Pop-Up Store in Ximending. Tune in for your daily dose of Taiwan news, business insights, and lifestyle updates!]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-11-29/TaiwanDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-11-29/TaiwanDaily_Podcast_Final.mp3" length="20675230" type="audio/mpeg"/>
+      <itunes:duration>14:21</itunes:duration>
+      <pubDate>Sun, 29 Nov 2026 10:49:13 +0800</pubDate>
     </item>
   </channel>
 </rss>
