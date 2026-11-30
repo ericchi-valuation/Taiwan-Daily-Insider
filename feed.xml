@@ -24,10 +24,10 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Sun, 29 Nov 2026 02:49:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:09:57 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Sun, 29 Nov 2026 10:49:13 +0800</pubDate>
+    <pubDate>Mon, 30 Nov 2026 11:09:54 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1803,6 +1803,14 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
       <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-11-29/TaiwanDaily_Podcast_Final.mp3" length="20675230" type="audio/mpeg"/>
       <itunes:duration>14:21</itunes:duration>
       <pubDate>Sun, 29 Nov 2026 10:49:13 +0800</pubDate>
+    </item>
+    <item>
+      <title>Taiwan Daily Insider - 2026-11-30</title>
+      <description><![CDATA[Following Taiwan's 2026 local elections, the TAIEX staged a massive rally past 40,000 points while voters approved a landmark referendum ending the nation's nuclear-free status. TSMC also announced strong revenue growth projections alongside reaching version 0.9 of its A14 process design kit. Featured Taipei events include the Dome Light Festival Music Market at Taipei Dome featuring live music and food stalls, alongside Mori CASA's Kyoto Craft Exhibition highlighting century-old Japanese artisanal design. Tune in for in-depth analysis on Taiwan's market dynamics, political policy shifts, and local lifestyle trends.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-11-30/TaiwanDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-11-30/TaiwanDaily_Podcast_Final.mp3" length="21312199" type="audio/mpeg"/>
+      <itunes:duration>14:47</itunes:duration>
+      <pubDate>Mon, 30 Nov 2026 11:09:54 +0800</pubDate>
     </item>
   </channel>
 </rss>
