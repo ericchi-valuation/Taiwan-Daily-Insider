@@ -24,10 +24,10 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Thu, 03 Dec 2026 21:18:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:53:00 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Fri, 04 Dec 2026 05:18:45 +0800</pubDate>
+    <pubDate>Fri, 04 Dec 2026 18:52:59 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1830,11 +1830,11 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
     </item>
     <item>
       <title>Taiwan Daily Insider - 2026-12-04</title>
-      <description><![CDATA[Today on Taiwan Daily Insider, we cover the Taiwan stock market's powerful rebound past the 42,000-point threshold, international analyst outlooks on Taiwan Semiconductor, and discussions surrounding a proposed government foreign agent registry. We also preview the festive German Christmas markets and the New Taipei Christmas City events lighting up the region. Tune in for your daily briefing on life and business in Taiwan.]]></description>
+      <description><![CDATA[Today's episode covers TSMC's latest foreign investment approvals in Japan, upcoming November revenue projections, and Central Bank updates on foreign exchange reserves and currency stability. We also highlight Taipei's festive holiday season events, including the Taipei 101 Snoopy Christmas installations and citywide winter markets. Tune in for your essential daily briefing on business, economy, and lifestyle in Taiwan.]]></description>
       <guid isPermaLink="false">https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-04/TaiwanDaily_Podcast_Final.mp3</guid>
-      <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-04/TaiwanDaily_Podcast_Final.mp3" length="14358821" type="audio/mpeg"/>
-      <itunes:duration>09:58</itunes:duration>
-      <pubDate>Fri, 04 Dec 2026 05:18:45 +0800</pubDate>
+      <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-04/TaiwanDaily_Podcast_Final.mp3" length="5189215" type="audio/mpeg"/>
+      <itunes:duration>03:36</itunes:duration>
+      <pubDate>Fri, 04 Dec 2026 18:52:59 +0800</pubDate>
     </item>
   </channel>
 </rss>
