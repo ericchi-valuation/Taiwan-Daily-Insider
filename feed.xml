@@ -24,10 +24,10 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:21:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:17:31 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Tue, 08 Dec 2026 15:21:42 +0800</pubDate>
+    <pubDate>Wed, 09 Dec 2026 14:17:26 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1867,6 +1867,14 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
       <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-08/TaiwanDaily_Podcast_Final.mp3" length="4944709" type="audio/mpeg"/>
       <itunes:duration>03:25</itunes:duration>
       <pubDate>Tue, 08 Dec 2026 15:21:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>Taiwan Daily Insider - 2026-12-09</title>
+      <description><![CDATA[Today's episode covers TSMC's pre-dividend market movements, Taiwan's 1.4nm production timeline reaffirmed by the NSTC, and a high-profile smuggling interception involving Nvidia B300 servers routed through Japan. We also cover the approval of the Shanghai deputy mayor's upcoming visit for the Taipei city forum and local weather updates. Local events feature the 2026 New Taipei City Christmas Land weekend concert series with Crowd Lu and Nine One One. Tune in for your daily essential briefing on Taiwan.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-09/TaiwanDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-09/TaiwanDaily_Podcast_Final.mp3" length="13140679" type="audio/mpeg"/>
+      <itunes:duration>09:07</itunes:duration>
+      <pubDate>Wed, 09 Dec 2026 14:17:26 +0800</pubDate>
     </item>
   </channel>
 </rss>
