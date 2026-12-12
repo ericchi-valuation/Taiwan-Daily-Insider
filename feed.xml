@@ -24,10 +24,10 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:16:40 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:35:44 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Fri, 11 Dec 2026 19:16:33 +0800</pubDate>
+    <pubDate>Sat, 12 Dec 2026 19:35:40 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1891,6 +1891,14 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
       <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-11/TaiwanDaily_Podcast_Final.mp3" length="14025917" type="audio/mpeg"/>
       <itunes:duration>09:44</itunes:duration>
       <pubDate>Fri, 11 Dec 2026 19:16:33 +0800</pubDate>
+    </item>
+    <item>
+      <title>Taiwan Daily Insider - 2026-12-12</title>
+      <description><![CDATA[Today's episode covers the historic 2,066-point drop in the Taiex, TSMC's record-breaking November revenue alongside its 2027 recruitment drive, and major overseas fundraising by MediaTek and other ASIC giants. We also examine President Lai's newly announced Taiwan Smart Nation Action Plan and new Ministry of Labor incentives for older workers. Weekend events include the massive New Taipei City Christmas Land Superstar Concert featuring Crowd Lu and GenBlue. Tune in for your complete daily briefing on Taiwan's business, policy, and lifestyle news.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-12/TaiwanDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-12/TaiwanDaily_Podcast_Final.mp3" length="8860568" type="audio/mpeg"/>
+      <itunes:duration>06:09</itunes:duration>
+      <pubDate>Sat, 12 Dec 2026 19:35:40 +0800</pubDate>
     </item>
   </channel>
 </rss>
