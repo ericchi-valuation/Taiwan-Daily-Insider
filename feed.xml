@@ -24,10 +24,10 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Sat, 12 Dec 2026 11:35:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:22:25 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Sat, 12 Dec 2026 19:35:40 +0800</pubDate>
+    <pubDate>Sun, 13 Dec 2026 17:22:22 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1899,6 +1899,14 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
       <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-12/TaiwanDaily_Podcast_Final.mp3" length="8860568" type="audio/mpeg"/>
       <itunes:duration>06:09</itunes:duration>
       <pubDate>Sat, 12 Dec 2026 19:35:40 +0800</pubDate>
+    </item>
+    <item>
+      <title>Taiwan Daily Insider - 2026-12-13</title>
+      <description><![CDATA[Today on Taiwan Daily Insider, we cover the central bank's upcoming rate decision set to end ten consecutive holds, the recent two-thousand-point drop in the local stock market alongside foreign capital outflows, foreign analysts flagging TSMC as a prime buy-the-dip opportunity, and new Ministry of Labor incentives for older workers. We also highlight festive holiday events including the New Taipei Christmas City concerts and seasonal markets. Tune in to stay ahead of the curve.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-13/TaiwanDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-13/TaiwanDaily_Podcast_Final.mp3" length="9937649" type="audio/mpeg"/>
+      <itunes:duration>06:53</itunes:duration>
+      <pubDate>Sun, 13 Dec 2026 17:22:22 +0800</pubDate>
     </item>
   </channel>
 </rss>
