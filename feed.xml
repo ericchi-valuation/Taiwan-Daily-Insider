@@ -24,10 +24,10 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Sun, 13 Dec 2026 09:22:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:46:03 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Sun, 13 Dec 2026 17:22:22 +0800</pubDate>
+    <pubDate>Mon, 14 Dec 2026 17:45:59 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1907,6 +1907,14 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
       <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-13/TaiwanDaily_Podcast_Final.mp3" length="9937649" type="audio/mpeg"/>
       <itunes:duration>06:53</itunes:duration>
       <pubDate>Sun, 13 Dec 2026 17:22:22 +0800</pubDate>
+    </item>
+    <item>
+      <title>Taiwan Daily Insider - 2026-12-14</title>
+      <description><![CDATA[This episode of Taiwan Daily Insider covers major market shifts including TSMC's projected milestones, recent foreign institutional investor movements on the Taiex, and discussions surrounding potential central bank interest rate adjustments. We also look at Taipei's weather, currency rates, and local happenings including the Colorful Taipei Christmas event and the upcoming Pikmin Taipei event. Tune in to stay fully informed on the latest developments across Taiwan.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-14/TaiwanDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-14/TaiwanDaily_Podcast_Final.mp3" length="5322753" type="audio/mpeg"/>
+      <itunes:duration>03:41</itunes:duration>
+      <pubDate>Mon, 14 Dec 2026 17:45:59 +0800</pubDate>
     </item>
   </channel>
 </rss>
