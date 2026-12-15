@@ -24,10 +24,10 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:46:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:52:22 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Mon, 14 Dec 2026 17:45:59 +0800</pubDate>
+    <pubDate>Tue, 15 Dec 2026 23:52:18 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1915,6 +1915,14 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
       <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-14/TaiwanDaily_Podcast_Final.mp3" length="5322753" type="audio/mpeg"/>
       <itunes:duration>03:41</itunes:duration>
       <pubDate>Mon, 14 Dec 2026 17:45:59 +0800</pubDate>
+    </item>
+    <item>
+      <title>Taiwan Daily Insider - 2026-12-15</title>
+      <description><![CDATA[Today's episode covers TSMC's night futures rebounding above the 2000 TWD mark alongside a massive November revenue surge, a sharp 926-point drop in the local stock market driven by heavy domestic investment trust selling, and the latest currency exchange rates. We also review the Taipei weather briefing and trending social media discussions across PTT and Dcard. Featured Taipei events include the 2026 Colorful Christmas Taipei festival lights and local holiday market guides. Tune in daily to stay informed on what matters most in Taiwan.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-15/TaiwanDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-15/TaiwanDaily_Podcast_Final.mp3" length="4152258" type="audio/mpeg"/>
+      <itunes:duration>02:52</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 23:52:18 +0800</pubDate>
     </item>
   </channel>
 </rss>
