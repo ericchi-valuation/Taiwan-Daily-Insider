@@ -24,10 +24,10 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:52:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:41:34 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Tue, 15 Dec 2026 23:52:18 +0800</pubDate>
+    <pubDate>Wed, 16 Dec 2026 17:41:30 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1923,6 +1923,14 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
       <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-15/TaiwanDaily_Podcast_Final.mp3" length="4152258" type="audio/mpeg"/>
       <itunes:duration>02:52</itunes:duration>
       <pubDate>Tue, 15 Dec 2026 23:52:18 +0800</pubDate>
+    </item>
+    <item>
+      <title>Taiwan Daily Insider - 2026-12-16</title>
+      <description><![CDATA[Today's episode covers major semiconductor news, including TSMC's multi-billion dollar expansion in Texas and its record foundry market share, alongside UMC's advanced packaging collaboration. We also explore the upcoming Central Bank interest rate deliberations and macro economic pressures. Local events feature Taipei's festive Christmas celebrations and holiday markets with light displays and vouchers. Tune in for your essential daily briefing on living and working in Taiwan.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-16/TaiwanDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-16/TaiwanDaily_Podcast_Final.mp3" length="10071187" type="audio/mpeg"/>
+      <itunes:duration>06:59</itunes:duration>
+      <pubDate>Wed, 16 Dec 2026 17:41:30 +0800</pubDate>
     </item>
   </channel>
 </rss>
