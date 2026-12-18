@@ -24,10 +24,10 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Thu, 17 Dec 2026 01:59:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:05:49 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Thu, 17 Dec 2026 09:59:10 +0800</pubDate>
+    <pubDate>Fri, 18 Dec 2026 09:05:43 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1939,6 +1939,14 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
       <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-17/TaiwanDaily_Podcast_Final.mp3" length="7875648" type="audio/mpeg"/>
       <itunes:duration>05:28</itunes:duration>
       <pubDate>Thu, 17 Dec 2026 09:59:10 +0800</pubDate>
+    </item>
+    <item>
+      <title>Taiwan Daily Insider - 2026-12-18</title>
+      <description><![CDATA[Eric brings you the top news for Friday, December 18, 2026, covering the central bank's rate hike to an 18-year high, massive stock market surges led by TSMC and tech rallies, and housing loan rule adjustments. The episode also highlights local online trending discussions on administrative and social topics, plus a look ahead to the top-ranked Taipei 101 New Year fireworks celebrations. Tune in daily for essential insights tailored to life in Taiwan.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-18/TaiwanDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-18/TaiwanDaily_Podcast_Final.mp3" length="12067987" type="audio/mpeg"/>
+      <itunes:duration>08:22</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 09:05:43 +0800</pubDate>
     </item>
   </channel>
 </rss>
