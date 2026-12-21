@@ -24,10 +24,10 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:16:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:51:32 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Sun, 20 Dec 2026 08:16:19 +0800</pubDate>
+    <pubDate>Mon, 21 Dec 2026 08:51:28 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1963,6 +1963,14 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
       <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-20/TaiwanDaily_Podcast_Final.mp3" length="9513212" type="audio/mpeg"/>
       <itunes:duration>06:36</itunes:duration>
       <pubDate>Sun, 20 Dec 2026 08:16:19 +0800</pubDate>
+    </item>
+    <item>
+      <title>Taiwan Daily Insider - 2026-12-21</title>
+      <description><![CDATA[This episode covers TSMC's expansion into memory foundry and its massive Texas investment, new China travel curbs for key tech personnel, and the central bank's latest rate hike and housing market adjustments. Local events include Taipei's festive Christmas markets and the sold-out Hi-Fi Unicorn 2026 concert. Tune in for your daily dose of essential Taiwan news.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-21/TaiwanDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-21/TaiwanDaily_Podcast_Final.mp3" length="9562740" type="audio/mpeg"/>
+      <itunes:duration>06:38</itunes:duration>
+      <pubDate>Mon, 21 Dec 2026 08:51:28 +0800</pubDate>
     </item>
   </channel>
 </rss>
