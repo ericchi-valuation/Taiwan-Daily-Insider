@@ -24,10 +24,10 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:51:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 02:57:30 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Mon, 21 Dec 2026 08:51:28 +0800</pubDate>
+    <pubDate>Tue, 22 Dec 2026 10:57:27 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1971,6 +1971,14 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
       <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-21/TaiwanDaily_Podcast_Final.mp3" length="9562740" type="audio/mpeg"/>
       <itunes:duration>06:38</itunes:duration>
       <pubDate>Mon, 21 Dec 2026 08:51:28 +0800</pubDate>
+    </item>
+    <item>
+      <title>Taiwan Daily Insider - 2026-12-22</title>
+      <description><![CDATA[Today on Taiwan Daily Insider, we cover foreign investment driving the Taiwan dollar higher, TSMC's latest foundry updates and 2027 outlook, GlobalWafers selling out capacity, and the Ministry of Labor's review on employer pension contributions. We also highlight Taipei's winter events, including holiday markets and the New Taipei warm winter tourism series. Tune in for your daily concise briefing on Taiwan's business, policy, and lifestyle trends.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-22/TaiwanDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-22/TaiwanDaily_Podcast_Final.mp3" length="4923393" type="audio/mpeg"/>
+      <itunes:duration>03:25</itunes:duration>
+      <pubDate>Tue, 22 Dec 2026 10:57:27 +0800</pubDate>
     </item>
   </channel>
 </rss>
