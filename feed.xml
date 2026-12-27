@@ -24,10 +24,10 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Sat, 26 Dec 2026 01:56:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:06:11 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Sat, 26 Dec 2026 09:56:03 +0800</pubDate>
+    <pubDate>Sun, 27 Dec 2026 09:06:07 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -2011,6 +2011,14 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
       <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-26/TaiwanDaily_Podcast_Final.mp3" length="8208552" type="audio/mpeg"/>
       <itunes:duration>05:41</itunes:duration>
       <pubDate>Sat, 26 Dec 2026 09:56:03 +0800</pubDate>
+    </item>
+    <item>
+      <title>Taiwan Daily Insider - 2026-12-27</title>
+      <description><![CDATA[Today's Taiwan Daily Insider covers the latest semiconductor sector rebounds led by Nvidia, TSMC's massive cash reserves amid AI market trends, central bank reports on the local AI supply chain, and growing efforts to counter industrial espionage. Local events feature the Kenshi Yonezu concert at the Taipei Dome and discussions on Xinyi district crowd management. Tune in for your daily dose of Taiwan news and lifestyle updates.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-27/TaiwanDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-27/TaiwanDaily_Podcast_Final.mp3" length="4492686" type="audio/mpeg"/>
+      <itunes:duration>03:07</itunes:duration>
+      <pubDate>Sun, 27 Dec 2026 09:06:07 +0800</pubDate>
     </item>
   </channel>
 </rss>
