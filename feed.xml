@@ -24,10 +24,10 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Mon, 28 Dec 2026 01:48:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:05:21 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Mon, 28 Dec 2026 09:48:50 +0800</pubDate>
+    <pubDate>Tue, 29 Dec 2026 12:05:17 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -2027,6 +2027,14 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
       <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-28/TaiwanDaily_Podcast_Final.mp3" length="5257551" type="audio/mpeg"/>
       <itunes:duration>03:38</itunes:duration>
       <pubDate>Mon, 28 Dec 2026 09:48:50 +0800</pubDate>
+    </item>
+    <item>
+      <title>Taiwan Daily Insider - 2026-12-29</title>
+      <description><![CDATA[Today's episode covers Taiwan's firm pushback against recent international remarks regarding its sovereignty, massive surges in the local stock market led by soaring carrier board stocks, and TSMC's upcoming advanced process price hikes alongside packaging innovations. We also highlight Taipei's soaring New Year hotel booking rates exceeding seventy percent, and the Taipei Fine Arts Museum's newly announced 2027 exhibition lineup. Tune in for your essential daily briefing on business, policy, and life in Taiwan.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-29/TaiwanDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-29/TaiwanDaily_Podcast_Final.mp3" length="5009283" type="audio/mpeg"/>
+      <itunes:duration>03:28</itunes:duration>
+      <pubDate>Tue, 29 Dec 2026 12:05:17 +0800</pubDate>
     </item>
   </channel>
 </rss>
