@@ -24,10 +24,10 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:21:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:02:42 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Wed, 30 Dec 2026 10:21:23 +0800</pubDate>
+    <pubDate>Thu, 31 Dec 2026 10:02:25 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -2043,6 +2043,14 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
       <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-30/TaiwanDaily_Podcast_Final.mp3" length="6871292" type="audio/mpeg"/>
       <itunes:duration>04:46</itunes:duration>
       <pubDate>Wed, 30 Dec 2026 10:21:23 +0800</pubDate>
+    </item>
+    <item>
+      <title>Taiwan Daily Insider - 2026-12-31</title>
+      <description><![CDATA[Today's episode covers Taiwan's year-end market close with TSMC's stock adjustment and upcoming January investor conference, Pentagon reports on cross-strait military developments, and local reactions from PTT and Dcard. Events include New Year's Day free admission to the National Palace Museum, immersive art exhibitions at Huashan, and Taipei's massive New Year's Eve countdown concerts. Tune in for your essential daily briefing on living and working in Taiwan.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-31/TaiwanDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-31/TaiwanDaily_Podcast_Final.mp3" length="7628634" type="audio/mpeg"/>
+      <itunes:duration>05:17</itunes:duration>
+      <pubDate>Thu, 31 Dec 2026 10:02:25 +0800</pubDate>
     </item>
   </channel>
 </rss>
