@@ -24,10 +24,10 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Thu, 31 Dec 2026 02:02:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:20:45 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Thu, 31 Dec 2026 10:02:25 +0800</pubDate>
+    <pubDate>Fri, 01 Jan 2027 10:20:29 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -2051,6 +2051,14 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
       <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2026-12-31/TaiwanDaily_Podcast_Final.mp3" length="7628634" type="audio/mpeg"/>
       <itunes:duration>05:17</itunes:duration>
       <pubDate>Thu, 31 Dec 2026 10:02:25 +0800</pubDate>
+    </item>
+    <item>
+      <title>Taiwan Daily Insider - 2027-01-01</title>
+      <description><![CDATA[Today's episode covers the New Taiwan dollar hitting a 23-year low at market close, TSMC's stellar 2026 market capitalization growth, and newly signed US legislation expediting arms sales to Taiwan alongside local labor pension updates. Local events feature the 2027 New Year's Day flag-raising ceremonies at the Presidential Office in Taipei and New Taipei City. Tune in for your essential daily briefing on Taiwan's business, policy, and lifestyle news.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2027-01-01/TaiwanDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2027-01-01/TaiwanDaily_Podcast_Final.mp3" length="11640415" type="audio/mpeg"/>
+      <itunes:duration>08:04</itunes:duration>
+      <pubDate>Fri, 01 Jan 2027 10:20:29 +0800</pubDate>
     </item>
   </channel>
 </rss>
