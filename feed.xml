@@ -24,10 +24,10 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Fri, 01 Jan 2027 02:20:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:20:06 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Fri, 01 Jan 2027 10:20:29 +0800</pubDate>
+    <pubDate>Sat, 02 Jan 2027 10:20:01 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -2059,6 +2059,14 @@ New episode every weekday. No fluff, no filler. Just Taiwan, decoded.</descripti
       <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2027-01-01/TaiwanDaily_Podcast_Final.mp3" length="11640415" type="audio/mpeg"/>
       <itunes:duration>08:04</itunes:duration>
       <pubDate>Fri, 01 Jan 2027 10:20:29 +0800</pubDate>
+    </item>
+    <item>
+      <title>Taiwan Daily Insider - 2027-01-02</title>
+      <description><![CDATA[Today's Taiwan Daily Insider covers the new 2027 labor reforms raising the minimum wage to 30,900 TWD, recent cross-strait remarks by President Lai Ching-te, and the latest semiconductor market dynamics surrounding TSMC. We also highlight Taipei events including the NCT 127 concert at the Taipei Arena and upcoming YOASOBI Taipei support activities. Tune in for your daily essential update on living and working in Taiwan.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2027-01-02/TaiwanDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/Taiwan-Daily-Insider/releases/download/ep-2027-01-02/TaiwanDaily_Podcast_Final.mp3" length="5433721" type="audio/mpeg"/>
+      <itunes:duration>03:46</itunes:duration>
+      <pubDate>Sat, 02 Jan 2027 10:20:01 +0800</pubDate>
     </item>
   </channel>
 </rss>
